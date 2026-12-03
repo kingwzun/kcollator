@@ -22,19 +22,18 @@ When using Room KMP with `BundledSQLiteDriver`, SQLite only ships with `BINARY`,
 
 ## Installation
 
-### JitPack
+### Maven Central
 
 ```kotlin
 // settings.gradle.kts
 dependencyResolutionManagement {
     repositories {
         mavenCentral()
-        maven { url = uri("https://jitpack.io") }
     }
 }
 
 // commonMain dependencies
-implementation("com.github.kingwzun:kcollator:0.1.0")
+implementation("io.github.kingwzun:kcollator:0.1.0")
 ```
 
 ### Gradle Composite Build / Local Clone
