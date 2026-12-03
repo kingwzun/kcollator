@@ -22,11 +22,19 @@
 
 ## 安装引入
 
-### Maven / JitPack（发布后）
+### JitPack
 
 ```kotlin
+// settings.gradle.kts
+dependencyResolutionManagement {
+    repositories {
+        mavenCentral()
+        maven { url = uri("https://jitpack.io") }
+    }
+}
+
 // commonMain dependencies
-implementation("io.github.kingwzun:kcollator:0.1.0")
+implementation("com.github.kingwzun:kcollator:0.1.0")
 ```
 
 ### Gradle Composite Build / 本地源码引入
